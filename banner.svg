@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Faisal - Cyber Security student, Islamabad">
+<style>
+text{font-family:'Fira Code',Consolas,Menlo,monospace}
+.g{fill:#34d399}.w{fill:#e6edf3}.m{fill:#8b949e}
+.l{animation:in .5s ease both}.l2{animation-delay:.6s}.l3{animation-delay:1.2s}.l4{animation-delay:1.8s}
+.c{animation:blink 1s steps(1) infinite}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.c{animation:none}}
+</style>
+<rect x="1" y="1" width="898" height="258" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M1 42H899" stroke="#30363d"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="46" cy="22" r="6" fill="#ffbd2e"/><circle cx="68" cy="22" r="6" fill="#27c93f"/>
+<text x="450" y="27" class="m" font-size="13" text-anchor="middle">faisal@islamabad: ~</text>
+<text x="40" y="82" class="l g" font-size="17">$ whoami</text>
+<text x="40" y="136" class="l l2 w" font-size="46" font-weight="700">Faisal</text>
+<text x="40" y="174" class="l l3 g" font-size="20">Cyber Security Student | Offensive Security</text>
+<text x="40" y="206" class="l l4 m" font-size="15">NCSA, Air University, Islamabad | Class of 2027</text>
+<g class="l l4"><text x="40" y="238" class="g" font-size="17">$</text><rect class="c g" x="58" y="224" width="10" height="17"/></g>
+</svg>
